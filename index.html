@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+
+<title>Pankaj Bhadwaj Trader | Trading Education</title>
+
+<meta name="description" content="Learn stock market basics, technical analysis, chart reading and risk management with Pankaj Bhadwaj Trader.">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#071426;
+  color:#fff;
+  line-height:1.6;
+}
+
+.container{
+  width:100%;
+  max-width:480px;
+  margin:auto;
+  padding:18px;
+}
+
+/* HEADER */
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 0;
+}
+
+.logo{
+  font-size:18px;
+  font-weight:800;
+  color:#f6c453;
+}
+
+.menu{
+  color:#fff;
+  font-size:13px;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+  padding:35px 12px 25px;
+}
+
+.tag{
+  display:inline-block;
+  padding:7px 15px;
+  border:1px solid #d6aa4b;
+  border-radius:30px;
+  color:#f6c453;
+  font-size:11px;
+  letter-spacing:1px;
+  margin-bottom:18px;
+}
+
+.hero h1{
+  font-size:34px;
+  line-height:1.2;
+  font-weight:900;
+}
+
+.hero h1 span{
+  color:#f6c453;
+}
+
+.hero p{
+  font-size:14px;
+  color:#b8c5d6;
+  margin:15px 0 22px;
+}
+
+/* PROFILE IMAGE */
+
+.profile{
+  margin:22px auto;
+  width:190px;
+  height:190px;
+  border-radius:22px;
+  border:3px solid #f6c453;
+  overflow:hidden;
+  box-shadow:0 0 30px rgba(246,196,83,.2);
+}
+
+.profile img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* BUTTON */
+
+.btn{
+  display:block;
+  width:100%;
+  text-align:center;
+  padding:15px;
+  border-radius:10px;
+  background:linear-gradient(135deg,#f6c453,#d99b25);
+  color:#071426;
+  font-weight:800;
+  text-decoration:none;
+  margin:15px 0;
+  font-size:15px;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 25px rgba(246,196,83,.25);
+}
+
+.secondary{
+  background:transparent;
+  color:#f6c453;
+  border:1px solid #f6c453;
+}
+
+/* SECTIONS */
+
+section{
+  padding:30px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:25px;
+  margin-bottom:10px;
+}
+
+.section-title span{
+  color:#f6c453;
+}
+
+.subtitle{
+  color:#9eafc4;
+  text-align:center;
+  font-size:13px;
+  margin-bottom:22px;
+}
+
+/* CARDS */
+
+.card{
+  background:#10243c;
+  border:1px solid #203b59;
+  border-radius:15px;
+  padding:19px;
+  margin-bottom:14px;
+  transition:.3s;
+}
+
+.card:hover{
+  border-color:#f6c453;
+  transform:translateY(-3px);
+}
+
+.card-icon{
+  font-size:28px;
+  margin-bottom:8px;
+}
+
+.card h3{
+  color:#f6c453;
+  font-size:17px;
+  margin-bottom:7px;
+}
+
+.card p{
+  font-size:13px;
+  color:#b8c5d6;
+}
+
+/* ABOUT */
+
+.about{
+  background:#10243c;
+  border-radius:16px;
+  padding:22px;
+  border:1px solid #203b59;
+}
+
+.about h3{
+  color:#f6c453;
+  margin-bottom:10px;
+}
+
+.about p{
+  font-size:14px;
+  color:#bdc9d8;
+}
+
+/* LEARNING */
+
+.learning-item{
+  padding:12px;
+  margin:10px 0;
+  background:#10243c;
+  border-radius:10px;
+  font-size:14px;
+  border-left:3px solid #f6c453;
+}
+
+/* DISCLAIMER */
+
+.disclaimer{
+  background:#17283d;
+  border-radius:12px;
+  padding:15px;
+  color:#aab9cb;
+  font-size:11px;
+  margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:25px 10px;
+  border-top:1px solid #203b59;
+  color:#91a1b5;
+  font-size:12px;
+}
+
+footer span{
+  color:#f6c453;
+}
+
+/* DESKTOP */
+
+@media(min-width:600px){
+  .container{
+    max-width:480px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <div class="logo">PB TRADER.</div>
+  <div class="menu">TRADING EDUCATION</div>
+</header>
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+
+  <div class="tag">WELCOME TO OFFICIAL PAGE</div>
+
+  <h1>
+    PANKAJ<br>
+    <span>BHADWAJ</span><br>
+    TRADER
+  </h1>
+
+  <p>
+    Learn Stock Market Concepts, Technical Analysis
+    & Smart Risk Management.
+  </p>
+
+  <!-- PROFILE IMAGE -->
+  <div class="profile">
+    <img src="pankaj.jpg"
+    alt="Pankaj Bhadwaj Trader"
+    onerror="this.src='https://placehold.co/400x400/10243c/f6c453?text=PANKAJ+BHADWAJ'">
+  </div>
+
+  <a href="https://t.me/YOUR_CHANNEL"
+  class="btn" target="_blank">
+    ✈ JOIN TELEGRAM CHANNEL
+  </a>
+
+  <a href="#education" class="btn secondary">
+    EXPLORE EDUCATION
+  </a>
+
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section>
+
+  <h2 class="section-title">
+    ABOUT <span>US</span>
+  </h2>
+
+  <p class="subtitle">
+    Your journey towards stock market knowledge
+  </p>
+
+  <div class="about">
+    <h3>Pankaj Bhadwaj Trader</h3>
+
+    <p>
+      Welcome to Pankaj Bhadwaj Trader.
+      Our goal is to make stock market education
+      simple and understandable for everyone.
+
+      Explore market concepts, chart reading,
+      trading psychology and risk management
+      through educational content.
+    </p>
+  </div>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+
+<section id="education">
+
+  <h2 class="section-title">
+    OUR <span>EDUCATION</span>
+  </h2>
+
+  <p class="subtitle">
+    Learn important stock market concepts
+  </p>
+
+  <div class="card">
+    <div class="card-icon">📊</div>
+    <h3>Technical Analysis</h3>
+    <p>
+      Understand charts, trends, support,
+      resistance and technical indicators.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">📈</div>
+    <h3>Chart Learning</h3>
+    <p>
+      Learn candlestick patterns, price action
+      and basic chart reading.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🧠</div>
+    <h3>Trading Psychology</h3>
+    <p>
+      Understand discipline, patience and
+      emotional decision-making.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🛡️</div>
+    <h3>Risk Management</h3>
+    <p>
+      Learn about position sizing, risk-reward
+      ratio and capital protection.
+    </p>
+  </div>
+
+</section>
+
+<!-- LEARNING SECTION -->
+
+<section>
+
+  <h2 class="section-title">
+    WHAT YOU WILL <span>LEARN</span>
+  </h2>
+
+  <p class="subtitle">
+    Build your stock market knowledge step by step
+  </p>
+
+  <div class="learning-item">
+    ✓ Stock Market Basics
+  </div>
+
+  <div class="learning-item">
+    ✓ Candlestick Patterns
+  </div>
+
+  <div class="learning-item">
+    ✓ Support & Resistance
+  </div>
+
+  <div class="learning-item">
+    ✓ Technical Indicators
+  </div>
+
+  <div class="learning-item">
+    ✓ Risk Management
+  </div>
+
+  <div class="learning-item">
+    ✓ Trading Psychology
+  </div>
+
+</section>
+
+<!-- TELEGRAM SECTION -->
+
+<section>
+
+  <div class="about" style="text-align:center;">
+
+    <h2 style="color:#f6c453;font-size:24px;">
+      JOIN OUR TELEGRAM
+    </h2>
+
+    <p style="margin-top:10px;">
+      Join our Telegram community to explore
+      stock market educational content and updates.
+    </p>
+
+    <a href="https://t.me/YOUR_CHANNEL"
+    class="btn" target="_blank">
+      ✈ JOIN TELEGRAM NOW
+    </a>
+
+  </div>
+
+</section>
+
+<!-- DISCLAIMER -->
+
+<div class="disclaimer">
+  <strong>DISCLAIMER:</strong>
+  This website is for educational purposes only.
+  Stock market investments are subject to market
+  risks. No guaranteed returns or profits are promised.
+  Please do your own research before making
+  any financial decision.
+</div>
+
+<footer>
+  <p>© 2026 <span>PANKAJ BHADWAJ TRADER</span></p>
+  <p>All Rights Reserved.</p>
+</footer>
+
+</div>
+
+</body>
+</html>
